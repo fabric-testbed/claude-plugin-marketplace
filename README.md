@@ -38,4 +38,4 @@ There are two ways to use the FABRIC Testbed Claude Code Plugin Marketplace:
 
 ## Funding
 
-Funded by the National Science Foundation (NSF), the Department of Energy (DOE), and other agencies.
+Funded by the National Science Foundation (NSF) and other agencies.
