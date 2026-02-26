@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions on GitHub Discussions
+    url: https://github.com/fabric-testbed/claude-plugin-marketplace/discussions
+    about: Ask questions about FABRIC experiments on the Discussions tab.
+  - name: Questions on FABRIC Knowledge Base
+    url: https://learn.fabric-testbed.net/
+    about: Find tutorials and documentation on the FABRIC Knowledge Base.
